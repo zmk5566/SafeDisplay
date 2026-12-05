@@ -5,7 +5,6 @@ class Safedisplay < Formula
   sha256 "537fa088821f807df446107a512c253a2bfdb3057c9c3d981ef1e5edd5cca52f"
   license "MIT"
 
-  depends_on :macos
   depends_on macos: :sonoma
 
   def install
