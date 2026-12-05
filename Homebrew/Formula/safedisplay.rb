@@ -2,7 +2,7 @@ class Safedisplay < Formula
   desc "macOS display output controller, EDID override, and HDMI link diagnostics"
   homepage "https://github.com/zmk5566/SafeDisplay"
   url "https://github.com/zmk5566/SafeDisplay/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "<REPLACE_WITH_SOURCE_TARBALL_SHA256>"
+  sha256 "537fa088821f807df446107a512c253a2bfdb3057c9c3d981ef1e5edd5cca52f"
   license "MIT"
 
   depends_on :macos
